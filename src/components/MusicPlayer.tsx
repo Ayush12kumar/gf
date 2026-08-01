@@ -11,8 +11,7 @@ export default function MusicPlayer() {
   const synthRef = useRef<any>(null);
 
   useEffect(() => {
-    // Standard HTML5 Audio with WAV/MP3 fallback
-    const audio = new Audio('/music/romantic.wav');
+    const audio = new Audio('/music/romantic.mp3');
     audio.loop = true;
     audioRef.current = audio;
 
@@ -148,9 +147,9 @@ export default function MusicPlayer() {
       </button>
       
       <div className="flex flex-col cursor-pointer" onClick={togglePlay}>
-        <span className="text-xs font-bold text-rose-950 uppercase tracking-wider">Our Song</span>
+        <span className="text-xs font-bold text-rose-950 uppercase tracking-wider">Perfect - Ed Sheeran</span>
         <span className="text-[11px] text-rose-600 font-medium">
-          {isPlaying ? "Playing Romantic Song 💕" : "Click to Play Song 🎵"}
+          {isPlaying ? "Playing Perfect 💕" : "Click to Play Perfect 🎵"}
         </span>
       </div>
 
